@@ -1,2 +1,3 @@
-- [Home](https://github.com/kanpurin/AlphaMovie/wiki)
-- [使い方](https://github.com/kanpurin/AlphaMovie/wiki/使い方)
+## [Home](https://github.com/kanpurin/AlphaMovie/wiki)
+## [使い方](https://github.com/kanpurin/AlphaMovie/wiki/使い方)
+- [オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/オブジェクト)
