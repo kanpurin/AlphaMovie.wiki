@@ -1,1 +1,2 @@
-aaaa
+- [Home](https://github.com/kanpurin/AlphaMovie/wiki)
+- [使い方](https://github.com/kanpurin/AlphaMovie/wiki/使い方)
