@@ -1,27 +1,38 @@
 ```mermaid
 classDiagram
-    あ <|-- a
-    あ <|-- Fish
-    あ <|-- Zebra
-    あ : +int age
-    あ: gender
-    あ: +isMammal()
-    あ: +mate()
-    class a{
-      +String beakColor
-      +swim()
-      +quack()
+    オブジェクト <|-- 視覚オブジェクト
+    オブジェクト <|-- サウンド
+    視覚オブジェクト <|-- 画像
+    視覚オブジェクト <|-- テキスト
+    視覚オブジェクト <|-- 動画
+    動画"0..1" *-- "0..1"サウンド
+    class オブジェクト{
+      <<Abstract>>
+      オブジェクトID
+      開始時間
+      終了時間
     }
-    class Fish{
-      -int sizeInFeet
-      -canEat()
+    class 視覚オブジェクト{
+      <<Abstract>>
+      サイズ
+      位置
+      エフェクト
     }
-    class Zebra{
-      +bool is_wild
-      +run()
+    class 画像{
+      画像パス
+    }
+    class テキスト{
+      テキスト
+      フォント
+    }
+    class 動画{
+      動画パス
+      元動画開始時間
+      再生速度
+    }
+    class サウンド{
+      サウンドパス
+      元サウンド開始時間
+      音量
     }
 ```
-
-[
-![AlphaMovie](https://github.com/kanpurin/AlphaMovie/assets/56508025/0db76c32-98dc-4bcb-86bc-48a0dc13c456)
-](https://lucid.app/lucidchart/5b19eca1-208f-4d7a-b702-b47b59440fc7/edit?beaconFlowId=FC0C7574C87BC73B&invitationId=inv_cffafd11-0124-4bbe-b135-b32e2d68d559&page=HWEp-vi-RSFO#)
