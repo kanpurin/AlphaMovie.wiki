@@ -4,5 +4,6 @@
 - [オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/オブジェクト)
 - [視覚オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/視覚オブジェクト)
 - [画像](https://github.com/kanpurin/AlphaMovie/wiki/画像)
+- [テキスト](https://github.com/kanpurin/AlphaMovie/wiki/テキスト)
 
 ***
