@@ -4,6 +4,8 @@
 - [視覚オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/視覚オブジェクト)
 - [画像](https://github.com/kanpurin/AlphaMovie/wiki/画像)
 - [テキスト](https://github.com/kanpurin/AlphaMovie/wiki/テキスト)
+- [動画](https://github.com/kanpurin/AlphaMovie/wiki/動画)
+- [サウンド](https://github.com/kanpurin/AlphaMovie/wiki/サウンド)
 - [待機](https://github.com/kanpurin/AlphaMovie/wiki/待機)
 
 ***
