@@ -1,5 +1,4 @@
-## [Home](https://github.com/kanpurin/AlphaMovie/wiki)
-## [使い方](https://github.com/kanpurin/AlphaMovie/wiki/使い方)
+## [オブジェクト一覧](https://github.com/kanpurin/AlphaMovie/wiki/使い方)
 [UML](https://github.com/kanpurin/AlphaMovie/wiki/UML)
 - [オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/オブジェクト)
 - [視覚オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/視覚オブジェクト)
