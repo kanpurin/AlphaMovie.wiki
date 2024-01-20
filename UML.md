@@ -17,6 +17,7 @@ classDiagram
       <<Abstract>>
       サイズ
       位置
+      レイヤー
       エフェクト
     }
     class 画像{
