@@ -1,3 +1,5 @@
+## [構文](https://github.com/kanpurin/AlphaMovie/wiki/構文)
+
 ## [オブジェクト一覧](https://github.com/kanpurin/AlphaMovie/wiki/オブジェクト一覧)
 [UML](https://github.com/kanpurin/AlphaMovie/wiki/UML)
 - [オブジェクト](https://github.com/kanpurin/AlphaMovie/wiki/オブジェクト)
