@@ -35,6 +35,7 @@ classDiagram
     class サウンド{
       サウンドパス
       元サウンド開始時間
+      再生速度
       音量
     }
     class 待機{
