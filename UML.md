@@ -27,6 +27,7 @@ classDiagram
     class テキスト{
       テキスト
       フォント
+      色
     }
     class 動画{
       動画パス
@@ -38,6 +39,7 @@ classDiagram
       元サウンド開始時間
       再生速度
       音量
+      エフェクト
     }
     class 待機{
     }
