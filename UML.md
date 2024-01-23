@@ -41,9 +41,4 @@ classDiagram
     }
     class 待機{
     }
-    class エフェクト{
-      種類
-      開始時間
-      終了時間
-    }
 ```
